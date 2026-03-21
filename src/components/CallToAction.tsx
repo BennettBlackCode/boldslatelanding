@@ -5,7 +5,7 @@ import Container from './Container';
 import { Mail, Send } from 'lucide-react';
 
 const inquiryTypes = [
-  'Agency — interested in our products',
+  'Agency, interested in your products',
   'Investor',
   'Media / Press',
   'Partnership',
@@ -62,7 +62,7 @@ export default function CallToAction() {
 
           {/* Subheading */}
           <p className="text-lg md:text-xl text-white/70 font-light max-w-2xl mb-10 leading-relaxed">
-            Whether you&apos;re an agency, investor, or just curious — we&apos;d love to hear from you.
+            Whether you&apos;re an agency, investor, or just curious, we&apos;d love to hear from you.
           </p>
 
           {submitted ? (

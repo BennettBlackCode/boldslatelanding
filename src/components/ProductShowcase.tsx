@@ -26,7 +26,7 @@ export default function ProductShowcase() {
               1ClickWebsite.ai
             </h2>
             <p className="text-lg md:text-xl text-[#545555] font-light leading-relaxed mb-8">
-              Your clients need websites. Building them shouldn&apos;t take weeks of back-and-forth. 1Click generates full WordPress sites — real pages, real SEO, real content — in minutes. Not mockups. Not templates. Done sites.
+              Your clients need websites. Building them shouldn&apos;t take weeks of back-and-forth. 1Click generates full WordPress sites with real pages, real SEO, and real content in minutes. Not mockups. Not templates. Done sites.
             </p>
             <ul className="space-y-4 mb-10">
               {[
@@ -60,7 +60,7 @@ export default function ProductShowcase() {
             <div className="aspect-[4/3] rounded-2xl bg-[#FAF8F7] border border-[#E5E2E0] overflow-hidden relative">
               <Image
                 src="/1click-homepage.png"
-                alt="1ClickWebsite.ai — launch SEO WordPress sites in minutes"
+                alt="1ClickWebsite.ai, launch SEO WordPress sites in minutes"
                 fill
                 className="object-cover object-top"
               />
@@ -77,18 +77,13 @@ export default function ProductShowcase() {
             transition={{ duration: 0.6 }}
             className="relative order-2 lg:order-1"
           >
-            <div className="aspect-[4/3] rounded-2xl bg-[#FAF8F7] border border-[#E5E2E0] overflow-hidden relative flex items-center justify-center">
-              <div className="absolute inset-0 bg-gradient-to-br from-[#FAF8F7] to-[#EDEAE8]" />
-              <div className="relative z-10 p-8 text-center">
-                <div className="w-16 h-16 rounded-2xl bg-[#010100] flex items-center justify-center mx-auto mb-4">
-                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                    <circle cx="12" cy="10" r="3" />
-                  </svg>
-                </div>
-                <p className="text-2xl font-semibold text-[#010100] mb-1">LocalProspects.ai</p>
-                <p className="text-sm text-[#545555] font-light">5M+ local businesses. AI-powered outreach.</p>
-              </div>
+            <div className="aspect-[4/3] rounded-2xl bg-[#111110] border border-[#E5E2E0] overflow-hidden relative">
+              <Image
+                src="/localprospects-hero.png"
+                alt="LocalProspects.ai, enriched data on every local business"
+                fill
+                className="object-cover object-top"
+              />
             </div>
           </motion.div>
 
@@ -107,13 +102,13 @@ export default function ProductShowcase() {
               LocalProspects.ai
             </h2>
             <p className="text-lg md:text-xl text-[#545555] font-light leading-relaxed mb-8">
-              Stop paying for five different tools to find leads. LocalProspects gives you 5 million+ local businesses with owner names, verified emails, phone numbers, and website intel — then writes your outreach copy with AI. One tool replaces your entire prospecting stack.
+              A live API that returns enriched data on any local business. Pick a niche, pick a city, and get back owner names, verified emails, phone numbers, tech stacks, and AI-generated summaries. Real-time results from Google Maps, not stale CSVs. One endpoint replaces your entire prospecting stack.
             </p>
             <ul className="space-y-4 mb-10">
               {[
-                '5M+ businesses across 70+ niches with verified contacts',
-                'AI-generated personalized outreach for every prospect',
-                'Integrates with Instantly & GoHighLevel',
+                'Live API with real-time enrichment, not a static database',
+                'Owner names, verified emails, phone & carrier, tech stack, social profiles',
+                'Integrates with Claude Code, GoHighLevel, Instantly, HubSpot & more',
               ].map((item) => (
                 <li key={item} className="flex items-start gap-3 text-[#545555] font-light text-lg">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#010100] mt-2.5 shrink-0" />
@@ -132,50 +127,6 @@ export default function ProductShowcase() {
           </motion.div>
         </div>
 
-        {/* Block 3: AgencyX2.ai — Text Left, Visual Right */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-20 items-center">
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
-            <div className="inline-flex items-center px-3 py-1 rounded-full bg-[#FAF8F7] border border-[#E5E2E0] mb-6">
-              <span className="w-1.5 h-1.5 rounded-full bg-amber-500 mr-2" />
-              <span className="text-xs font-bold text-[#010100] uppercase tracking-wider">Coming Soon</span>
-            </div>
-            <h2 className="text-[28px] md:text-[36px] lg:text-[44px] font-semibold text-[#010100] leading-[1.1] mb-6">
-              AgencyX2.ai
-            </h2>
-            <p className="text-lg md:text-xl text-[#545555] font-light leading-relaxed mb-8">
-              The all-in-one operating system for agencies that want to scale without scaling headcount. Automate fulfillment, manage clients, and 2x your output — powered by AI agents that actually do the work.
-            </p>
-            <div className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#FAF8F7] border border-[#E5E2E0] text-[#545555] text-base font-light">
-              Launching 2025
-            </div>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.15 }}
-            className="relative"
-          >
-            <div className="aspect-[4/3] rounded-2xl bg-[#FAF8F7] border border-[#E5E2E0] overflow-hidden relative flex items-center justify-center">
-              <div className="absolute inset-0 bg-gradient-to-br from-[#FAF8F7] to-[#EDEAE8]" />
-              <div className="relative z-10 p-8 text-center">
-                <div className="w-16 h-16 rounded-2xl bg-[#010100] flex items-center justify-center mx-auto mb-4">
-                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
-                  </svg>
-                </div>
-                <p className="text-2xl font-semibold text-[#010100] mb-1">AgencyX2.ai</p>
-                <p className="text-sm text-[#545555] font-light">2x your agency. Zero extra headcount.</p>
-              </div>
-            </div>
-          </motion.div>
-        </div>
       </Container>
     </section>
   );

@@ -9,7 +9,7 @@ const nextConfig: NextConfig = {
       },
       {
         protocol: 'https',
-        hostname: 'ojiytsplzyffdgobssut.supabase.co',
+        hostname: 'ui-avatars.com',
       },
     ],
     // Use unoptimized images for Cloudflare Pages (no server-side optimization)

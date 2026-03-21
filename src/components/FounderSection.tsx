@@ -26,7 +26,11 @@ export default function FounderSection() {
           </div>
 
           <blockquote className="text-[22px] md:text-[28px] lg:text-[32px] text-[#010100] font-light leading-[1.5] mb-12">
-            I ran an agency and every tool I bought promised to save time — but they all just gave me more dashboards and left the actual work to me. So I started building software that delivers the finished result. That&apos;s what BoldSlate is. Products that do the work, not just show you where it is.
+            I ran an agency and every tool I bought promised to save time.
+            <br /><br />
+            But they all just gave me more dashboards and left the actual work to me.
+            <br /><br />
+            So I started building software that delivers the finished result. That&apos;s what Bold Slate is. Products that do the work, not just show you where it is.
           </blockquote>
 
           <div className="flex flex-col items-center gap-4">

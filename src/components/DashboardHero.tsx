@@ -47,11 +47,11 @@ export default function DashboardHero() {
                 <div className="flex items-center gap-4">
                   <AvatarCircles
                     avatarUrls={[
-                      "https://ojiytsplzyffdgobssut.supabase.co/storage/v1/object/public/Assets/lane%20image.png",
-                      "https://ojiytsplzyffdgobssut.supabase.co/storage/v1/object/public/Assets/vince%20image.png",
-                      "https://ojiytsplzyffdgobssut.supabase.co/storage/v1/object/public/Assets/frankie%20image.png",
-                      "https://ojiytsplzyffdgobssut.supabase.co/storage/v1/object/public/Assets/Social%20Proof/Jeremy%20Friedland/Jeremy%20Friedland%20Profile%20Pic%20-%20AutomatePro.jpg",
-                      "https://ojiytsplzyffdgobssut.supabase.co/storage/v1/object/public/Assets/Social%20Proof/Nicklaus%20Conley/Nicklaus%20Conley%20Profile%20Pic%20Tekton%20Growth.jpg",
+                      "https://ui-avatars.com/api/?name=Lane&background=1a1a1a&color=fff&size=128&font-size=0.4",
+                      "https://ui-avatars.com/api/?name=Vince&background=2d2d2d&color=fff&size=128&font-size=0.4",
+                      "https://ui-avatars.com/api/?name=Frankie&background=3a3a3a&color=fff&size=128&font-size=0.4",
+                      "https://ui-avatars.com/api/?name=JF&background=4a4a4a&color=fff&size=128&font-size=0.4",
+                      "https://ui-avatars.com/api/?name=NC&background=555555&color=fff&size=128&font-size=0.4",
                     ]}
                   />
                   <div className="text-left">
@@ -70,7 +70,7 @@ export default function DashboardHero() {
 
               {/* Subheading */}
               <p className="mx-auto mt-8 max-w-2xl text-[20px] md:text-[24px] leading-[1.6] text-[#545555] font-light">
-                Most agency tools give you a dashboard and leave the work to you. We build products that deliver the finished outcome — so you can focus on your clients.
+                Most agency tools give you a dashboard and leave the work to you. We build products that deliver the finished outcome so you can focus on your clients.
               </p>
             </AnimatedGroup>
 
