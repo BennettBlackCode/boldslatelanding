@@ -4,7 +4,6 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { AnimatedGroup } from '@/components/ui/animated-group';
-import { AvatarCircles } from '@/components/ui/avatar-circles';
 
 const transitionVariants = {
   item: {
@@ -42,27 +41,6 @@ export default function DashboardHero() {
         <div className="mx-auto max-w-7xl px-6">
           <div className="text-center sm:mx-auto lg:mr-auto lg:mt-0">
             <AnimatedGroup variants={transitionVariants}>
-              {/* Social Proof Badge */}
-              <div className="mb-8 flex flex-col items-center justify-center gap-3">
-                <div className="flex items-center gap-4">
-                  <AvatarCircles
-                    avatarUrls={[
-                      "https://ui-avatars.com/api/?name=Lane&background=1a1a1a&color=fff&size=128&font-size=0.4",
-                      "https://ui-avatars.com/api/?name=Vince&background=2d2d2d&color=fff&size=128&font-size=0.4",
-                      "https://ui-avatars.com/api/?name=Frankie&background=3a3a3a&color=fff&size=128&font-size=0.4",
-                      "https://ui-avatars.com/api/?name=JF&background=4a4a4a&color=fff&size=128&font-size=0.4",
-                      "https://ui-avatars.com/api/?name=NC&background=555555&color=fff&size=128&font-size=0.4",
-                    ]}
-                  />
-                  <div className="text-left">
-                    <div className="flex items-center gap-1 text-[#010100]">
-                      <span className="text-lg">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                    </div>
-                    <p className="text-sm font-medium text-[#545555]">Trusted by Innovators</p>
-                  </div>
-                </div>
-              </div>
-
               {/* Main Heading */}
               <h1 className="text-[42px] md:text-[52px] lg:text-[60px] leading-[1.05] font-semibold text-[#010100] max-w-4xl mx-auto">
                 Save your agency thousands of hours of human time
