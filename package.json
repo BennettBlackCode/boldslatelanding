@@ -3,13 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "node scripts/prepare-site.mjs && next dev",
+    "build": "node scripts/prepare-site.mjs && next build",
     "build:worker": "npx @opennextjs/cloudflare build",
     "start": "next start",
-    "lint": "eslint",
+    "lint": "eslint src scripts/prepare-site.mjs inquiries design/pe/round4/contact.mjs",
     "preview": "npx @opennextjs/cloudflare dev",
-    "deploy": "npx @opennextjs/cloudflare deploy"
+    "deploy": "npx @opennextjs/cloudflare deploy",
+    "test": "node --experimental-strip-types --test inquiries/contact.test.mjs"
   },
   "dependencies": {
     "@hugeicons/core-free-icons": "^2.0.0",
@@ -20,12 +21,13 @@
     "clsx": "^2.1.1",
     "lucide-react": "^0.554.0",
     "motion": "^12.23.24",
-    "next": "^15.5.2",
-    "react": "^19.2.1",
-    "react-dom": "^19.2.1",
+    "next": "^15.5.31",
+    "react": "^19.2.9",
+    "react-dom": "^19.2.9",
     "tailwind-merge": "^3.4.0"
   },
   "devDependencies": {
+    "@eslint/eslintrc": "^3.3.3",
     "@opennextjs/cloudflare": "^1",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",

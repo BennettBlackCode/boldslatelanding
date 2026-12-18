@@ -246,7 +246,7 @@ def company_pages():
         doc=read_content(CONTENT/(name+'.md'))
         body=f'''<article>
          <div class="intro-page legal-intro">
-          <div class="eyeline">Draft · December 17, 2026</div>
+          <div class="eyeline">Updated December 17, 2026</div>
           <h1>{doc['title']}<span>.</span></h1>
           <p>{doc['summary']}</p>
          </div>
